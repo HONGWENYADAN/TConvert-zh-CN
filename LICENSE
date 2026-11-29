@@ -1,0 +1,28 @@
+TConvert 社区汉化版（TConvert-zh-CN）
+Copyright (C) 2018 Robert Jordan（上游 TConvert 作者）
+Copyright (C) 2026 HONGWENYADAN（简体中文汉化与修改）
+
+本程序是自由软件：你可以根据自由软件基金会发布的 GNU 通用公共许可证
+第 3 版（或你选择的更新版本）的条款重新发布和/或修改它。
+
+本程序的分发是希望它有用，但不提供任何担保，甚至不包括适销性
+或特定用途适用性的默示担保。详见 GNU 通用公共许可证。
+
+你应该已经收到一份 GNU 通用公共许可证的副本。如果没有，
+请参见 <https://www.gnu.org/licenses/gpl-3.0.html>。
+
+──────────────────────────────────────────────────────────
+GNU GENERAL PUBLIC LICENSE
+Version 3, 29 June 2007
+
+本仓库不内嵌完整的 GPLv3 正文以保持仓库轻量。
+完整协议文本（674 行，英文原文，未做任何修改）随发布包提供：
+  · Release 中的 TConvert-1.0.0-zh-CN-source.zip → LICENSE.txt
+  · 或官方地址：https://www.gnu.org/licenses/gpl-3.0.txt
+
+上游项目（同样以 GPLv3 发布）：
+  https://github.com/trigger-death/TConvert
+  Copyright (C) 2018 Robert Jordan (trigger_death)
+
+∎ 本仓库与发布包均不包含任何《泰拉瑞亚》游戏素材。
+  游戏内容及美术资源版权归 Re-Logic 所有。
