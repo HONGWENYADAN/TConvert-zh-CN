@@ -8,6 +8,8 @@ TConvert 的社区简体中文版：把《泰拉瑞亚》的 `Content` 解包成
 
 核心功能来自上游 [TConvert](https://github.com/trigger-death/TConvert) 1.0.2.1（Robert Jordan / trigger_death）。
 
+**详细教程：[教程.md](教程.md)**（提取 / 转换 / 备份 / 脚本 四个页签逐项说明；软件里的「帮助 → 使用教程」也直接打开这个页面）。
+
 ---
 
 ## 使用前
@@ -40,7 +42,7 @@ TConvert 的社区简体中文版：把《泰拉瑞亚》的 `Content` 解包成
 
 | 文件 | 内容 |
 | --- | --- |
-| `TConvert-1.0.0-zh-CN-portable.zip` | 程序 + 使用说明 + LICENSE + 11 份对照表，解压即用 |
+| `TConvert-1.0.0-zh-CN-portable.zip` | 程序 + 使用说明 + 教程 + LICENSE + 11 份对照表，解压即用 |
 | `TConvert-1.0.0-zh-CN.exe` | 只有主程序，单文件，内嵌 ffmpeg |
 | `TConvert-1.0.0-zh-CN-source.zip` | 只有源码，不含 exe，也不含 ffmpeg.exe |
 | `TConvert-1.0.0-zh-CN-dev.zip` | 开发包：源码 + ffmpeg + 文档 + 对照表 + 截图 + 交接文档，给要接着改的人或 AI |
@@ -53,60 +55,18 @@ release 页最下方 GitHub 自动生成的 `Source code (zip / tar.gz)` 是仓�
 
 ---
 
-## 使用
+## 使用（摘要）
 
-### 定位游戏目录
+完整步骤看 [教程.md](教程.md)，这里只列四个页签各自做什么：
 
-首次启动会自动读取 Steam 版《泰拉瑞亚》的路径。没读到就点「定位游戏目录」，选到：
+| 页签 | 作用 | 关键点 |
+| --- | --- | --- |
+| 提取 | xnb → png / wav | 输出文件名带中文译名，编号保留；底部「输出中文名」可关 |
+| 转换 | png / wav → xnb | **文件名带中文也能直接转**，会自动去名成 `Item_757.xnb` |
+| 备份 | 全量备份 / 只补差异还原 | 改图前先备份，改坏了能回滚 |
+| 脚本 | 一次跑多步，精确控制输出 | XML 脚本，元素 `File` / `Out` / `Backup` / `Restore` |
 
-```
-...\steamapps\common\Terraria\Content
-```
-
-### 提取
-
-在**提取**页选好输入（`Content` 或其子目录）和输出目录，勾选图像 / 音效 / 字体 / 音乐，点「提取」。
-
-输出镜像原目录：
-
-```
-D:\Terraria解包\
-├─ Images\    Item_757 泰拉刃.png、Tiles_3 植物.png、Armor\Armor_45 海盗衣.png
-├─ Sounds\    Item_14 爆炸.wav、Custom\dd2_betsy_death_1 双足翼龙·死亡1.wav
-├─ Fonts\     战斗数字等位图字体的图集页
-└─ 01 森林、白天 - Overworld Day.wav …（音乐 104 首）
-```
-
-提取页底部的「输出中文名」默认开启；取消后文件名与英文原版一致（`Item_757.png`），设置会记住。
-
-### 转换
-
-在**转换**页选好输入（改过的资源）和目标 `Content` 目录（先备份），点「转换」。文件名里的中文会自动去掉，`Item_757 泰拉刃.png` 会写成 `Item_757.xnb`。
-
-本版不支持输出 LZX 压缩格式的 XNB（原因见[许可与合规](#许可与合规)）。输出的是未压缩 XNB，XNA / MonoGame / FNA 都能读，体积略大。
-
-### 音乐
-
-勾选「音乐」后导出 104 首 wav，文件名是 `编号 中文曲名 - English Name`。编号对应游戏里的 `Music_N`，已用音频指纹逐首核对。
-
-### 命令行
-
-```powershell
-# 提取整个 Content
-TConvert-1.0.0-zh-CN.exe -e -i "C:\Program Files (x86)\Steam\steamapps\common\Terraria\Content" -o "D:\out"
-
-# 只提取图像与音效
-TConvert-1.0.0-zh-CN.exe -e -i "...\Content" -o "D:\out" -images -sounds
-
-# 转换回去
-TConvert-1.0.0-zh-CN.exe -c -i "D:\out" -o "...\Terraria\Content"
-```
-
-完整参数用 `--help` 查看。
-
-### 游戏更新后
-
-命名只认编号，新版本的资源会保留英文原名，不会套错译名；也可能出现其他问题。想补译名，在源码 `TConvert\Resources\*Names.txt` 里加一行 `编号<TAB>中文名`，或者把同名 txt 放在 exe 旁边覆盖内嵌表（不用重新编译，空文件表示禁用该表）。
+首次启动自动读 Steam 版路径；没读到点「定位游戏目录」，选到 `...\steamapps\common\Terraria\Content`。
 
 ---
 
@@ -119,9 +79,7 @@ TConvert-1.0.0-zh-CN.exe -c -i "D:\out" -o "...\Terraria\Content"
 | 英文本身表意 | 英文在前，中文加括号 | `Mount_UFO (坐骑·UFO)`、`Achievements (成就界面)` |
 | 只有编号又无名 | 补中文类别，不编造译名 | `Background_12 背景图`、`Player_Hair_5 发型` |
 
-同一实体在不同表里统一用「物品 ID」表的官方译名。字体字形（每个文件是一个字符）不加中文。
-
-软件里「帮助 → 汉化说明」有同样的说明。
+同一实体在不同表里统一用「物品 ID」表的官方译名。字体字形（每个文件是一个字符）不加中文。软件里「帮助 → 汉化说明」有同样的说明。
 
 ---
 
@@ -137,7 +95,7 @@ TConvert-1.0.0-zh-CN.exe -c -i "D:\out" -o "...\Terraria\Content"
 
 - 全中文界面，30 张内嵌译名表，可用外部 txt 覆盖
 - 提取页的「输出中文名」开关，默认开启
-- 「帮助 → 汉化说明」页；关于页写明性质、上游、授权与免责
+- 「帮助 → 汉化说明」页与「帮助 → 使用教程」页；关于页写明性质、上游、授权与免责
 - 移除「压缩图像」功能：原实现依赖微软 `xcompress32.dll`，授权不允许再分发，XNB 一律未压缩输出
 
 ---
