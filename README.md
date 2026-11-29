@@ -41,7 +41,7 @@
 
 ## 下载
 
-在 [Releases](https://github.com/HONGWENYADAN/TConvert-zh-CN/releases) 里按需选择：
+在 [发布](https://github.com/HONGWENYADAN/TConvert-zh-CN/releases) 里按需选择：
 
 | 文件 | 内容 | 适合 |
 | :--- | :--- | :--- |
@@ -50,10 +50,7 @@
 | `TConvert-1.0.0-zh-CN-source.zip` | 只有源码，不含 exe，也不含 ffmpeg.exe | 自己编译 |
 | `TConvert-1.0.0-zh-CN-dev.zip` | 源码 + ffmpeg + 文档 + 对照表 + 截图 + 交接文档 | 接着改代码（人或 AI） |
 
-> [!NOTE]
-> release 页最下方 GitHub 自动生成的 `Source code (zip / tar.gz)` 是**仓库快照**，只有 README、LICENSE、说明和截图，**没有程序**。
->
-> 源码包里没有 exe 是正常的：exe 是编译产物，单独发布；`ffmpeg.exe` 有 34 MB，属第三方二进制，需要自己从 [ffmpeg 官网](https://ffmpeg.org/) 取一份放进 `TConvert\Resources\`。
+
 
 **系统要求**：Windows + .NET Framework 4.0 及以上。首次运行被 SmartScreen 拦时，点「更多信息 → 仍要运行」。
 
