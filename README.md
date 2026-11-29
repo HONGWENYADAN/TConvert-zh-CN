@@ -43,6 +43,7 @@ TConvert 的社区简体中文版：把《泰拉瑞亚》的 `Content` 解包成
 | `TConvert-1.0.0-zh-CN-portable.zip` | 程序 + 使用说明 + LICENSE + 11 份对照表，解压即用 |
 | `TConvert-1.0.0-zh-CN.exe` | 只有主程序，单文件，内嵌 ffmpeg |
 | `TConvert-1.0.0-zh-CN-source.zip` | 只有源码，不含 exe，也不含 ffmpeg.exe |
+| `TConvert-1.0.0-zh-CN-dev.zip` | 开发包：源码 + ffmpeg + 文档 + 对照表 + 截图 + 交接文档，给要接着改的人或 AI |
 
 release 页最下方 GitHub 自动生成的 `Source code (zip / tar.gz)` 是仓库快照，只有 README、LICENSE、说明和截图，没有程序。
 
@@ -121,6 +122,12 @@ TConvert-1.0.0-zh-CN.exe -c -i "D:\out" -o "...\Terraria\Content"
 同一实体在不同表里统一用「物品 ID」表的官方译名。字体字形（每个文件是一个字符）不加中文。
 
 软件里「帮助 → 汉化说明」有同样的说明。
+
+---
+
+## 开发 / 二次修改
+
+要接着改这个工具（人或 AI）：下载 `TConvert-1.0.0-zh-CN-dev.zip`，先读里面的 **`读我先看.md`**（现状、三条铁律、目录导航、30 分钟上手），再读 `交接说明.md`（编译/验证/发版流程）和 `工程概况.md`（决策记录）。仓库里的 [开发版/读我先看.md](开发版/读我先看.md) 是同一份。
 
 ---
 
