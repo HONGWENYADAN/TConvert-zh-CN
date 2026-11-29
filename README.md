@@ -10,15 +10,10 @@ TConvert 的社区简体中文版：把《泰拉瑞亚》的 `Content` 解包成
 
 **详细教程：[教程.md](教程.md)**（提取 / 转换 / 备份 / 脚本 四个页签逐项说明；软件里的「帮助 → 使用教程」也直接打开这个页面）。
 
----
-
-## 使用前
-
-- 需要自备正版《泰拉瑞亚》（Steam / GOG 等正规渠道）。本工具只读你自己机器上已装游戏的 `Content` 目录。
-- 本工具不含游戏素材：仓库和发布包里没有贴图、音效、音乐、字体或游戏代码，只有程序本体和译名文本。
-- 游戏内容（贴图、音效、音乐、字体、代码）版权归 Re-Logic。提取出的素材仅限本机学习、研究和自用 mod，不要再分发、公开传播或商用。
-- 不是 Re-Logic 官方作品，也不是 TConvert 官方续作，与 Re-Logic 和上游作者均无隶属关系；使用后果由使用者承担。
-- 译名整理自 Terraria Wiki（CC BY-NC-SA），仅供参考。权利方认为有不妥内容，提 Issue 会处理。
+本项目不包含任何游戏内的资源，若需使用，您需自行安装正版《Terraria》。
+游戏内容（贴图、音效、音乐、字体、代码）版权归 Re-Logic。提取出的素材仅限本机学习、研究和自用 mod，不要再分发、公开传播或商用。
+不是 Re-Logic 官方作品，也不是 TConvert 官方续作，与 Re-Logic 和上游作者均无隶属关系；使用后果由使用者承担。
+译名整理自 Terraria Wiki（CC BY-NC-SA），仅供参考。权利方认为有不妥内容，提 Issue 会处理。
 
 ---
 
@@ -38,7 +33,7 @@ TConvert 的社区简体中文版：把《泰拉瑞亚》的 `Content` 解包成
 
 ## 下载
 
-在 [Releases](https://github.com/HONGWENYADAN/TConvert-zh-CN/releases) 里：
+在 [发布](https://github.com/HONGWENYADAN/TConvert-zh-CN/releases) 里：
 
 | 文件 | 内容 |
 | --- | --- |
