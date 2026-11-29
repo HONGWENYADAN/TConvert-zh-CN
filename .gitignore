@@ -1,0 +1,12 @@
+# 构建产物
+bin/
+obj/
+*.user
+*.suo
+
+# 内嵌依赖（34MB，源码包内不含，自行放入 TConvert/Resources/ffmpeg.exe）
+TConvert/Resources/ffmpeg.exe
+
+# 系统
+Thumbs.db
+desktop.ini
