@@ -35,14 +35,19 @@
 
 ---
 
-## 下载
+## 下载（看这里，三个文件别搞混）
 
-到 [Releases](https://github.com/HONGWENYADAN/TConvert-zh-CN/releases) 下载：
+到 [Releases](https://github.com/HONGWENYADAN/TConvert-zh-CN/releases) 下载，**普通用户只需要第一个**：
 
-| 文件 | 说明 |
-| --- | --- |
-| `TConvert-1.0.0-zh-CN.exe` | 主程序，单文件，内嵌 ffmpeg，无需安装 |
-| `TConvert-1.0.0-zh-CN-source.zip` | 完整源码（GPLv3 合规要求；含 30 张译名表） |
+| # | 文件 | 里面有什么 | 谁需要 |
+| --- | --- | --- | --- |
+| ① | **`TConvert-1.0.0-zh-CN-portable.zip`** | **程序 exe + 使用说明 + LICENSE + README + 11 份对照表 CSV**，解压即用 | **普通用户下载这个** |
+| ② | `TConvert-1.0.0-zh-CN.exe` | 只有主程序本体（单文件、内嵌 ffmpeg） | 只想拿 exe 的人 |
+| ③ | `TConvert-1.0.0-zh-CN-source.zip` | **只有源码**（.sln / .cs / .xaml / 30 张译名表 / 修改说明），**不含 exe，也不含 ffmpeg.exe** | 开发者、想自己编译的人 |
+
+> ⚠️ 页面最下面 GitHub 自动生成的 **`Source code (zip)` / `Source code (tar.gz)`** 是**仓库快照**（只有 README、LICENSE、说明和截图），**里面没有程序**，不要下这个当软件用。
+>
+> 为什么 ③ 的源码包里没有 exe？因为 GPLv3 要求「源码」与「可运行程序」分开提供：exe 是编译产物（见 ①/②），源码留给人编译（见 ③）；而 `ffmpeg.exe` 有 34 MB，属于第三方二进制，源码包按惯例不附带，自行从 [ffmpeg 官网](https://ffmpeg.org/) 取一份放进 `TConvert\Resources\` 即可编译。
 
 系统要求：Windows + .NET Framework 4.0 及以上（Win7 及以上自带或可装）。首次运行若被 SmartScreen 拦，点「更多信息 → 仍要运行」。
 
